@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tangkap Buah</title>
+    <link rel="stylesheet" href="game1.css">
+</head>
+
+<body>
+
+    <div class="game">
+
+        <div class="top-bar">
+            <h1>🍎 Tangkap Buah</h1>
+
+            <p>Score: <strong id="score">0</strong></p>
+
+            <div class="lives" id="lives">
+    <img src="images/nyawa.png" alt="Life">
+    <img src="images/nyawa.png" alt="Life">
+    <img src="images/nyawa.png" alt="Life">
+</div>
+        </div>
+
+        <div class="stage">
+
+            <canvas id="gameCanvas" width="800" height="450"></canvas>
+
+            <div class="panel" id="startPanel">
+                <h2>Fruit Catcher!</h2>
+                <p>Catch the fruits and avoid the bombs!</p>
+                <button id="startButton">Start Game</button>
+            </div>
+
+            <div class="panel" id="gameOverPanel" hidden>
+                <h2>Game Over!</h2>
+                <p>Your final score: <strong id="finalScore">0</strong></p>
+                <button id="restartButton">Play Again</button>
+            </div>
+
+        </div>
+
+        <p class="help">
+            Use ← → arrow keys or move your mouse to control the basket.
+            Catch fruits and avoid bombs!
+        </p>
+
+    </div>
+
+    <script src="game1.js"></script>
+
+</body>
+</html>

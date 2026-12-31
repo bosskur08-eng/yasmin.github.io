@@ -1,0 +1,171 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 20px;
+    background: #2f5d3a;
+    color: #fffbe9;
+    font-family: "Trebuchet MS", Verdana, sans-serif;
+}
+
+.game {
+    width: 100%;
+    max-width: 700px;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    margin-top: 5px;
+}
+
+.top-bar {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.top-bar p {
+    margin: 0;
+}
+
+.top-bar strong {
+    color: #ffd43a;
+    font-size: 1.2rem;
+}
+
+.lives {
+    display: flex;
+    gap: 5px;
+}
+
+.lives img {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+}
+
+.lives img.lost {
+    opacity: 0.25;
+    filter: grayscale(1);
+}
+
+/* Game board */
+
+.game-board {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    padding: 15px;
+    background: #244b30;
+    border: 5px solid #fffbe9;
+    border-radius: 15px;
+}
+
+.card {
+    aspect-ratio: 1 / 1;
+    border: 3px solid #fffbe9;
+    border-radius: 12px;
+    background: #ffd43a;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.card img {
+    width: 75%;
+    height: 75%;
+    object-fit: contain;
+}
+
+.card .question {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #3a2b05;
+}
+
+.card.matched {
+    background: #a6d99b;
+    border-color: #fffbe9;
+    cursor: default;
+}
+
+.card:disabled {
+    cursor: default;
+}
+
+/* Panel */
+
+.panel {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    background: rgba(24, 56, 33, 0.92);
+    text-align: center;
+    z-index: 10;
+}
+
+.panel[hidden] {
+    display: none;
+}
+
+.panel h2 {
+    font-size: 2rem;
+    margin: 0;
+}
+
+.panel p {
+    max-width: 350px;
+    line-height: 1.5;
+}
+
+button {
+    padding: 12px 28px;
+    border: none;
+    border-radius: 10px;
+    background: #ffd43a;
+    color: #3a2b05;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ffe27a;
+}
+
+.help {
+    margin-top: 20px;
+}
+
+@media (max-width: 450px) {
+
+    .game-board {
+        gap: 7px;
+        padding: 8px;
+    }
+
+    .card .question {
+        font-size: 1.5rem;
+    }
+
+}

@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Match Game</title>
+    <link rel="stylesheet" href="game2.css">
+</head>
+
+<body>
+
+    <div class="game">
+
+        <h1>Memory Match</h1>
+        <p class="subtitle">Remember the pictures and find the matching pairs!</p>
+
+        <div class="top-bar">
+
+            <p>Level: <strong id="level">1</strong></p>
+
+            <p>Score: <strong id="score">0</strong></p>
+
+            <div class="lives" id="lives">
+                <img src="images/nyawa.png" alt="Life">
+                <img src="images/nyawa.png" alt="Life">
+                <img src="images/nyawa.png" alt="Life">
+            </div>
+
+        </div>
+
+        <div class="game-board" id="gameBoard"></div>
+
+        <div class="panel" id="startPanel">
+
+            <h2>Memory Match!</h2>
+
+            <p>Memorise the pictures before they disappear!</p>
+
+            <button id="startButton">Start Game</button>
+
+        </div>
+
+        <div class="panel" id="messagePanel" hidden>
+
+            <h2 id="messageTitle">Game Over!</h2>
+
+            <p id="messageText"></p>
+
+            <button id="nextButton">Continue</button>
+
+        </div>
+
+        <p class="help" id="helpText">
+            Remember the pictures and match the same fruits!
+        </p>
+
+    </div>
+
+    <script src="game2.js"></script>
+
+</body>
+</html>
